@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Netflix+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix" class="logo">
+            <div class="nav-links">
+                <select class="language">
+                    <option>EN</option>
+                    <option>HI</option>
+                </select>
+                <button class="signin">Sign In</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <div class="hero-gradient"></div>
+        <div class="hero-content">
+            <h1>Unlimited movies, TV shows, and more</h1>
+            <p>Watch anywhere. Cancel anytime.</p>
+            <div class="hero-actions">
+                <input type="email" placeholder="Email address" class="email-input">
+                <button class="cta-primary">Get Started <span>▶</span></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Movie Sections -->
+    <main class="main">
+        <section class="movie-row" data-row="trending">
+            <h2 class="row-title">Trending Now</h2>
+            <div class="movie-grid"></div>
+        </section>
+        <section class="movie-row" data-row="action">
+            <h2 class="row-title">Action Movies</h2>
+            <div class="movie-grid"></div>
+        </section>
+        <section class="movie-row" data-row="comedy">
+            <h2 class="row-title">Comedies</h2>
+            <div class="movie-grid"></div>
+        </section>
+    </main>
+
+    <!-- Movie Modal -->
+    <div class="modal" id="movieModal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div class="modal-poster"></div>
+            <div class="modal-details">
+                <h2 class="modal-title"></h2>
+                <p class="modal-rating">⭐ <span class="rating"></span></p>
+                <p class="modal-description"></p>
+                <div class="modal-actions">
+                    <button class="play-btn">▶ Play</button>
+                    <button class="mylist-btn">+ My List</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Netflix+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix" class="logo">
+            <div class="nav-links">
+                <select class="language">
+                    <option>EN</option>
+                    <option>HI</option>
+                </select>
+                <button class="signin">Sign In</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <div class="hero-gradient"></div>
+        <div class="hero-content">
+            <h1>Unlimited movies, TV shows, and more</h1>
+            <p>Watch anywhere. Cancel anytime.</p>
+            <div class="hero-actions">
+                <input type="email" placeholder="Email address" class="email-input">
+                <button class="cta-primary">Get Started <span>▶</span></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Movie Sections -->
+    <main class="main">
+        <section class="movie-row" data-row="trending">
+            <h2 class="row-title">Trending Now</h2>
+            <div class="movie-grid"></div>
+        </section>
+        <section class="movie-row" data-row="action">
+            <h2 class="row-title">Action Movies</h2>
+            <div class="movie-grid"></div>
+        </section>
+        <section class="movie-row" data-row="comedy">
+            <h2 class="row-title">Comedies</h2>
+            <div class="movie-grid"></div>
+        </section>
+    </main>
+
+    <!-- Movie Modal -->
+    <div class="modal" id="movieModal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div class="modal-poster"></div>
+            <div class="modal-details">
+                <h2 class="modal-title"></h2>
+                <p class="modal-rating">⭐ <span class="rating"></span></p>
+                <p class="modal-description"></p>
+                <div class="modal-actions">
+                    <button class="play-btn">▶ Play</button>
+                    <button class="mylist-btn">+ My List</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
